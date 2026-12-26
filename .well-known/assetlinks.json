@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.garwn.bossfighter.companion",
+    "sha256_cert_fingerprints": [
+      "6F:3A:7A:5F:00:19:29:77:1C:72:AE:D9:DD:F5:C0:31:21:56:55:21:DD:9C:8F:34:16:34:BF:D8:AF:B0:DC:C5",
+      "9C:ED:60:77:B3:D4:5E:8A:6E:01:1F:93:02:28:D3:CD:17:67:61:C5:FC:6A:40:78:F5:52:7D:9E:E6:80:5E:C6"
+    ]
+  }
+}]
